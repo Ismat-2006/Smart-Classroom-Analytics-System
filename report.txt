@@ -1,0 +1,10 @@
+SMART CLASSROOM ANALYTICS REPORT
+==================================================
+Class Average: 67.53
+Highest Average: 91.67
+Lowest Average: 44.00
+Pass Percentage: 100.00%
+Grade A Students: 7
+Grade B Students: 30
+Grade C Students: 58
+Grade D Students: 5
